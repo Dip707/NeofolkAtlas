@@ -106,6 +106,7 @@ if (resolved.length) {
   console.log(`Known missing local reference(s) resolved since snapshot: ${resolved.length}`);
   for (const item of resolved) console.log(key(item));
   console.log(`Refresh snapshot after reviewing the intentional repair: node tools/check-local-refs.mjs --write-known`);
+  process.exit(1);
 }
 
 console.log(`Local reference snapshot ok (${current.length} known missing local reference(s)).`);
