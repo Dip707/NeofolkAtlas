@@ -1,0 +1,66 @@
+{
+  "index.html": {
+    "nav": "bf58e55995b71bf0c8beb61495b2a3f30103aae5ef180e2454b90c828a76601b",
+    "footer": "86a85b058b0965fcb0b6c030aae4da4975e0927303f6d9e5ad2141302d05076e"
+  },
+  "approach.html": {
+    "nav": "4c88661272c71e3285a4adeb5d582ace67f975c3fda7a5fcad26397def42bc62",
+    "footer": "86a85b058b0965fcb0b6c030aae4da4975e0927303f6d9e5ad2141302d05076e"
+  },
+  "current-work.html": {
+    "nav": "489869dc84573a54be6e23ffd10e092bdf82273a6368ce36f6121116947dbd84",
+    "footer": "c146cd5953f62072323f0ae91c0c32c523f5395f4f687d63b93ae1941daab78d"
+  },
+  "education.html": {
+    "nav": "bf58e55995b71bf0c8beb61495b2a3f30103aae5ef180e2454b90c828a76601b",
+    "footer": "c146cd5953f62072323f0ae91c0c32c523f5395f4f687d63b93ae1941daab78d"
+  },
+  "food-system.html": {
+    "nav": "2f38f4ad168c2fc304e50e55d0b0e29b5c5db557bcf4bdbef4b5671f7ac2ecc7",
+    "footer": "35f32e55771895fc8d7fec035456e84966df01aaef9bfd03c03007c97ae3a40d"
+  },
+  "masterplan.html": {
+    "nav": "bf58e55995b71bf0c8beb61495b2a3f30103aae5ef180e2454b90c828a76601b",
+    "footer": "c146cd5953f62072323f0ae91c0c32c523f5395f4f687d63b93ae1941daab78d"
+  },
+  "mobility.html": {
+    "nav": "73ccc524fa7fb346bb38a64db15125751f62c4e012f27a16b438f57a0f5c0730",
+    "footer": "35f32e55771895fc8d7fec035456e84966df01aaef9bfd03c03007c97ae3a40d"
+  },
+  "partnerships.html": {
+    "nav": "157951caf08c457d733a6ef27cc411efe1ca5e75f97588d6d8e2e3da066f70c1",
+    "footer": "c146cd5953f62072323f0ae91c0c32c523f5395f4f687d63b93ae1941daab78d"
+  },
+  "roadmap.html": {
+    "nav": "bf58e55995b71bf0c8beb61495b2a3f30103aae5ef180e2454b90c828a76601b",
+    "footer": "c146cd5953f62072323f0ae91c0c32c523f5395f4f687d63b93ae1941daab78d"
+  },
+  "team.html": {
+    "nav": "f07ab746e8e4cd4e6b08cf6c2a5427adb61c902126733c18115f0ab112bd53b9",
+    "footer": "35f32e55771895fc8d7fec035456e84966df01aaef9bfd03c03007c97ae3a40d"
+  },
+  "transparency.html": {
+    "nav": "bf58e55995b71bf0c8beb61495b2a3f30103aae5ef180e2454b90c828a76601b",
+    "footer": "c146cd5953f62072323f0ae91c0c32c523f5395f4f687d63b93ae1941daab78d"
+  },
+  "women-education.html": {
+    "nav": "bf58e55995b71bf0c8beb61495b2a3f30103aae5ef180e2454b90c828a76601b",
+    "footer": "c146cd5953f62072323f0ae91c0c32c523f5395f4f687d63b93ae1941daab78d"
+  },
+  "culture.html": {
+    "nav": "e0dc6b67ed94904a561c9dcab7140c831c5bb35b5aa4251563b7136b36c5b09d",
+    "footer": "3e101cb2a6eb60a2304ed60c98fdd01eb7c0f41db1a21f5925900e02f3b77fa4"
+  },
+  "contact.html": {
+    "nav": "68eb6281b3694ad94bfba0efe2fdae6919decb8a2623cb98008c62783b5e7906",
+    "footer": "1f016aa6469f22fbcf8e6f4523e17642b2ab158065a39464f0939d4c3e0b4f2f"
+  },
+  "faq.html": {
+    "nav": "bf58e55995b71bf0c8beb61495b2a3f30103aae5ef180e2454b90c828a76601b",
+    "footer": "c146cd5953f62072323f0ae91c0c32c523f5395f4f687d63b93ae1941daab78d"
+  },
+  "journal.html": {
+    "nav": "bf58e55995b71bf0c8beb61495b2a3f30103aae5ef180e2454b90c828a76601b",
+    "footer": "35f32e55771895fc8d7fec035456e84966df01aaef9bfd03c03007c97ae3a40d"
+  }
+}
