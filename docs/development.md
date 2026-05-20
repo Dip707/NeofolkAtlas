@@ -49,6 +49,7 @@ Quality work must not change website appearance unless a visual change is explic
 - `iNHET_Masterplan.html`
 
 Record console errors before and after the change. If appearance changes, split that work into a separate visual change.
+Use `docs/visual-baseline.md` as the checklist for recording page-by-page console and appearance notes.
 
 ## Repository Constraints
 
