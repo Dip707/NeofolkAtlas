@@ -1,0 +1,422 @@
+[
+  {
+    "file": "curator-apply.html",
+    "attr": "href",
+    "value": "iNHET-logo.png",
+    "resolved": "iNHET-logo.png"
+  },
+  {
+    "file": "curator-apply.html",
+    "attr": "href",
+    "value": "styles.css",
+    "resolved": "styles.css"
+  },
+  {
+    "file": "journal.html",
+    "attr": "src",
+    "value": "current-work-plan.png",
+    "resolved": "current-work-plan.png"
+  },
+  {
+    "file": "journal.html",
+    "attr": "src",
+    "value": "Preview.png",
+    "resolved": "Preview.png"
+  },
+  {
+    "file": "library.html",
+    "attr": "href",
+    "value": "iNHET-logo.png",
+    "resolved": "iNHET-logo.png"
+  },
+  {
+    "file": "library.html",
+    "attr": "href",
+    "value": "styles.css",
+    "resolved": "styles.css"
+  },
+  {
+    "file": "Nonsense/account-settings.html",
+    "attr": "href",
+    "value": "internal-styles.css?v=2",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/account-settings.html",
+    "attr": "src",
+    "value": "app.js?v=2",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/arbiter-dashboard.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/arbiter-dashboard.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/attendance.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/attendance.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/autoedu.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/autoedu.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/batches.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/batches.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/curator-dashboard.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/curator-dashboard.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/dictionary.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/dictionary.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/discovery.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/discovery.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/domain.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/domain.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/forum.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/forum.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/guide.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/guide.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/help.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/help.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/index.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/index.html",
+    "attr": "href",
+    "value": "pilot.html",
+    "resolved": "Nonsense/pilot.html"
+  },
+  {
+    "file": "Nonsense/index.html",
+    "attr": "href",
+    "value": "pilot.html",
+    "resolved": "Nonsense/pilot.html"
+  },
+  {
+    "file": "Nonsense/index.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/module-editor.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/module-editor.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/module.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/module.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/modules.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/modules.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/neoscore.html",
+    "attr": "href",
+    "value": "internal-styles.css?v=4",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/neoscore.html",
+    "attr": "src",
+    "value": "app.js?v=4",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/operator-dashboard.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/operator-dashboard.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/peers.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/peers.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/research.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/research.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/reset-password.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/reset-password.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/seeker-dashboard.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/seeker-dashboard.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/studios.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/studios.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/subjects.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/subjects.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/teaching-log.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/teaching-log.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/vision.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/vision.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "Nonsense/workshop.html",
+    "attr": "href",
+    "value": "internal-styles.css",
+    "resolved": "Nonsense/internal-styles.css"
+  },
+  {
+    "file": "Nonsense/workshop.html",
+    "attr": "src",
+    "value": "app.js",
+    "resolved": "Nonsense/app.js"
+  },
+  {
+    "file": "pilot.html",
+    "attr": "href",
+    "value": "iNHET-logo.png",
+    "resolved": "iNHET-logo.png"
+  },
+  {
+    "file": "pilot.html",
+    "attr": "href",
+    "value": "styles.css",
+    "resolved": "styles.css"
+  },
+  {
+    "file": "portfolio.html",
+    "attr": "href",
+    "value": "iNHET-logo.png",
+    "resolved": "iNHET-logo.png"
+  },
+  {
+    "file": "portfolio.html",
+    "attr": "href",
+    "value": "styles.css",
+    "resolved": "styles.css"
+  },
+  {
+    "file": "profile.html",
+    "attr": "href",
+    "value": "iNHET-logo.png",
+    "resolved": "iNHET-logo.png"
+  },
+  {
+    "file": "profile.html",
+    "attr": "href",
+    "value": "styles.css?v=2",
+    "resolved": "styles.css"
+  },
+  {
+    "file": "syllabus.html",
+    "attr": "href",
+    "value": "iNHET-logo.png",
+    "resolved": "iNHET-logo.png"
+  },
+  {
+    "file": "syllabus.html",
+    "attr": "href",
+    "value": "styles.css",
+    "resolved": "styles.css"
+  }
+]
